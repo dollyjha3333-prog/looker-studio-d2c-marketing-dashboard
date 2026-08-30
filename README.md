@@ -13,17 +13,17 @@
 
 ## Skills demonstrated
 - Data blending (Left outer join on Date)
-- Calculated fields with SUM() wrappers
-- Geo map + bubble chart
-- Nested filtering across sources
-- Growth lever hypothesis from data
+- Calculated fields with SUM() wrappers (ratio trap avoidance)
+- Geo map + bubble chart for multi-dimension city analysis
+- Nested filtering across blended and single sources
+- Growth lever hypothesis from ROAS and fill rate data
 
 ## Screenshots
-![Page 1](screenshots/page1-revenue-analysis.png)
-![Page 2](screenshots/page2-adspend-overview.png)
-![Page 3](screenshots/page3-campaign-analysis.png)
-![Page 4](screenshots/page4-marketing-performance.png)
-![Page 5](screenshots/page5-d2c-sales.png)
+![Page 1](screenshots/looker%20Dashboard%20page1.png)
+![Page 2](screenshots/looker%20Dashboard%20page%202.png)
+![Page 3](screenshots/looker%20Dashboard%20page%203.png)
+![Page 4](screenshots/looker%20Dashboard%20page%204.png)
+![Page 5](screenshots/looker%20Dashboard%20page%205.png)
 
 ## Live Dashboard
 [View on Looker Studio](https://datastudio.google.com/reporting/6b6a4258-5512-4283-aeda-10fe651f28b4)
